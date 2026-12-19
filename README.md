@@ -1,3 +1,32 @@
-# Zavis Releases
+# Zavis для Windows
 
-Public release metadata and signed announcements for Zavis. Source code is not published here. The signed feed will appear as feed.json once the publisher is configured.
+<img width="680" alt="Zavis — диагностика и настройка ПК" src="https://github.com/user-attachments/assets/02634d0e-b4d0-4098-857a-2c669a77aa0f">
+
+**[Скачать Zavis.exe для Windows x64](https://github.com/krepostnoy777/zavis-releases/releases/latest/download/Zavis.exe)** · [Последний релиз](https://github.com/krepostnoy777/zavis-releases/releases/latest) · [Все версии](https://github.com/krepostnoy777/zavis-releases/releases)
+
+Завис помогает понять, что нагружает ПК, куда ушло место на диске и какие настройки стоит проверить. Установщик не нужен. SHA-256 и сведения о проверке файла указаны на странице соответствующего релиза.
+
+## Что внутри
+
+| Задача | Что показывает Завис |
+| --- | --- |
+| Найти причину тормозов | Загрузка ЦП и памяти, процессы, автозапуск, драйверы и журналы Windows |
+| Найти большие файлы | Интерактивная карта дисков и предпросмотр очистки |
+| Настроить Windows | Профили «Баланс», «Производительность» и Extreme; предпросмотр и откат поддерживаемых изменений |
+| Проверить и сравнить | Аудит защитных настроек, локальная сверка SHA-256, история и отчёты |
+
+**Макс** — локальный 3D-помощник. Напишите «Покажи кто жрёт ОЗУ», и он откроет процессы, отсортированные по памяти. Он не применяет настройки и не запускает сканирование за вас.
+
+<details>
+<summary>Посмотреть интерфейс: карта дисков и оптимизация</summary>
+
+<a href="https://github.com/user-attachments/assets/953b11cb-4310-4527-a561-df90f0f7bb1c"><img width="420" alt="Карта дисков Zavis" src="https://github.com/user-attachments/assets/953b11cb-4310-4527-a561-df90f0f7bb1c"></a>
+<a href="https://github.com/user-attachments/assets/0f22df71-8b0f-4d42-83b8-02c8bd963429"><img width="420" alt="Профили оптимизации Zavis" src="https://github.com/user-attachments/assets/0f22df71-8b0f-4d42-83b8-02c8bd963429"></a>
+
+</details>
+
+## Перед запуском
+
+У опубликованной версии 1.0.0 нет подписи Authenticode, нативная проверка на Windows 10/11 не завершена, операции с повышением прав в этой сборке недоступны. Если Windows блокирует запуск, не отключайте защиту.
+
+Здесь публикуются готовые сборки и сведения о выпусках. Исходный код приложения в этом репозитории не размещается.
